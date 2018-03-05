@@ -10,6 +10,6 @@ items still needed (2/19/18): 3 styrofoam balls, 3 poles and bases to mount styr
 
 
 Video camera received 2/27/18 
-items ordered 3/2/18: 3 2" styrofoam balls, pack of 12" wooden skewers, 4" styrofoam blocks, HS185 servo wench, 4 1/2" chrome steel ball bearings, 2 ultrasonic sensors, 3 bluesmirf silvers, 713-101020073 electromagnet, 12 3V lithium coin batteries, 4 3V coin battery holders
+items ordered 3/2/18: 3 2" styrofoam balls, pack of 12" wooden skewers, 4" styrofoam blocks, HS785 servo wench, 4 1/2" chrome steel ball bearings, 2 ultrasonic sensors, 3 bluesmirf silvers, 713-101020073 electromagnet, 12 3V lithium coin batteries, 4 3V coin battery holders
 
 4" styrofoam blocks received 3/5/18
