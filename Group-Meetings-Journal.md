@@ -22,4 +22,15 @@
 2/26/18 met to discuss eagle cad and pcb schematic so we can reach our pcb milestone by week 6
 
 3/5/18 met to discuss individual progress reports and work on individual assignments
+
+3/20/18 met to discuss Interim Demo
+         1) What we are ready to present (or will be by 3/22/18)
+            1) Servo arm
+            2) Sensor navigation
+            3) Video feed and user interface navigation
+         2) What we still need work on or figure out 
+            1) RSSI 
+            2) Blob Detection
+            3) Encoders
+            4) Autonomous navigation with video feed
         
