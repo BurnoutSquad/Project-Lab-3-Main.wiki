@@ -34,3 +34,4 @@
             3) Encoders
             4) Autonomous navigation with video feed
         
+3/26/18 met to discuss blob detection, where we are, and next steps
