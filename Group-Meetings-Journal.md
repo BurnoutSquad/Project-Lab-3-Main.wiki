@@ -35,3 +35,11 @@
             4) Autonomous navigation with video feed
         
 3/26/18 met to discuss blob detection, where we are, and next steps
+
+3/30/18 met to discuss the week's plans
+
+4/2/18 met to see where each person was at for the week
+
+4/3/18 met in lab to work on individual parts
+
+4/4/18 met in lab to finalize individual parts and begin interfacing code for all MSP430 hardware components  
